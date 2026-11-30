@@ -1,0 +1,19 @@
+# Temporary files
+*.log
+*.tmp
+
+# Environment and secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+vendor/
