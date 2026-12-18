@@ -1,10 +1,23 @@
-# Temporary files
-*.log
-*.tmp
-
-# Environment and secrets
+# Environment variables and secrets
 .env
 .env.*
+!.env.example
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+dist/
+build/
+.vite/
+coverage/
+
+# Logs and temporary files
+*.log
+*.tmp
+npm-debug.log*
+*.cache
 
 # IDE
 .vscode/
@@ -13,7 +26,17 @@
 # Operating system
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Dependencies
-node_modules/
-vendor/
+# Local databases and backups
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+*.dump
+
+# PHP development files
+.phpunit.cache/
+
+# TypeScript build cache
+*.tsbuildinfo
